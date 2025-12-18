@@ -1,0 +1,5 @@
+sanskar,$2b$12$uAUpHnTUpXgp/KxJcyfqF.SLbu6/bg5JmJSpwhqhLIzKHqb3R1BtC
+rog,$2b$12$8Sqhfitof4lF4gY/NN0q8O8lV3L9ZpTO25O71lOtGMT6nhJLO4bCm
+ahmed,$2b$12$UPUVarzifECR/g1qNGb1De/oizvm04YvN5doDroRLpTuoItBUYpAG
+conor,$2b$12$oZ78TIHNpm4EE2g6y03X1.F7YJmXAow/tiJmJp/TAAy7HpBgL8Mai
+bob,$2b$12$.OmTfAzKGvfMoD6ZQM.HGesfA4eG5psYwItCUjvBLbGekrbAZ.YW.
